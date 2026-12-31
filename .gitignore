@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Generated audio / local captures
+*.wav
+*.mp3
+*.m4a
+*.flac
+recordings/*
+!recordings/.gitkeep
